@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-11-28T03:29:36+00:00",
- "signal_date": "2026-11-27",
+ "generated_at": "2026-12-01T10:09:09+00:00",
+ "signal_date": "2026-11-30",
  "market": {
-  "spy_close": 728.32,
-  "spy_sma200": 733.34,
-  "spy_rsi2": 79.1,
+  "spy_close": 732.92,
+  "spy_sma200": 733.6,
+  "spy_rsi2": 85.7,
   "spy_up200": false
  },
  "strategies": {
