@@ -21,7 +21,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-11-23"
    },
-   "last_price": 245.91
+   "last_price": 245.87
   },
   {
    "strategy": "A",
@@ -87,7 +87,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-11-23"
    },
-   "last_price": 28.31
+   "last_price": 28.32
   },
   {
    "strategy": "A",
@@ -109,8 +109,8 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-11-23"
    },
-   "last_price": 1157.05
+   "last_price": 1158.36
   }
  ],
- "updated": "2026-12-03T21:09:24+00:00"
+ "updated": "2026-12-04T10:47:16+00:00"
 }
