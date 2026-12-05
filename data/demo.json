@@ -21,7 +21,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-11-23"
    },
-   "last_price": 245.87
+   "last_price": 247.32
   },
   {
    "strategy": "A",
@@ -43,7 +43,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-11-23"
    },
-   "last_price": 53.61
+   "last_price": 54.33
   },
   {
    "strategy": "A",
@@ -65,7 +65,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-11-23"
    },
-   "last_price": 477.52
+   "last_price": 485.35
   },
   {
    "strategy": "A",
@@ -87,7 +87,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-11-23"
    },
-   "last_price": 28.32
+   "last_price": 28.86
   },
   {
    "strategy": "A",
@@ -109,8 +109,68 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-11-23"
    },
-   "last_price": 1158.36
+   "last_price": 1144.7
+  },
+  {
+   "strategy": "A",
+   "signal_date": "2026-12-04",
+   "symbol": "MSFT",
+   "name": "Microsoft",
+   "sector": "Information Technology",
+   "close": 450.0,
+   "entry": 442.17,
+   "stop": 430.43,
+   "target": 459.79,
+   "risk": 11.744,
+   "risk_pct": 2.66,
+   "reward_pct": 3.98,
+   "rsi2": 1.7,
+   "below_sma5_atr": 1.36,
+   "score": -1.743,
+   "result": {
+    "status": "PENDING"
+   }
+  },
+  {
+   "strategy": "A",
+   "signal_date": "2026-12-04",
+   "symbol": "AAPL",
+   "name": "Apple Inc.",
+   "sector": "Information Technology",
+   "close": 345.87,
+   "entry": 342.11,
+   "stop": 336.47,
+   "target": 350.57,
+   "risk": 5.6398,
+   "risk_pct": 1.65,
+   "reward_pct": 2.47,
+   "rsi2": 4.6,
+   "below_sma5_atr": 0.52,
+   "score": -4.615,
+   "result": {
+    "status": "PENDING"
+   }
+  },
+  {
+   "strategy": "A",
+   "signal_date": "2026-12-04",
+   "symbol": "AON",
+   "name": "Aon plc",
+   "sector": "Financials",
+   "close": 333.37,
+   "entry": 329.49,
+   "stop": 323.68,
+   "target": 338.22,
+   "risk": 5.8152,
+   "risk_pct": 1.76,
+   "reward_pct": 2.65,
+   "rsi2": 4.9,
+   "below_sma5_atr": 0.61,
+   "score": -4.871,
+   "result": {
+    "status": "PENDING"
+   }
   }
  ],
- "updated": "2026-12-04T10:47:16+00:00"
+ "updated": "2026-12-05T03:01:22+00:00"
 }
