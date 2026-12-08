@@ -21,7 +21,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-11-23"
    },
-   "last_price": 247.32
+   "last_price": 245.61
   },
   {
    "strategy": "A",
@@ -43,7 +43,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-11-23"
    },
-   "last_price": 54.33
+   "last_price": 53.04
   },
   {
    "strategy": "A",
@@ -65,7 +65,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-11-23"
    },
-   "last_price": 485.35
+   "last_price": 481.26
   },
   {
    "strategy": "A",
@@ -87,7 +87,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-11-23"
    },
-   "last_price": 28.86
+   "last_price": 28.92
   },
   {
    "strategy": "A",
@@ -109,7 +109,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-11-23"
    },
-   "last_price": 1144.7
+   "last_price": 1134.03
   },
   {
    "strategy": "A",
@@ -128,8 +128,10 @@
    "below_sma5_atr": 1.36,
    "score": -1.743,
    "result": {
-    "status": "PENDING"
-   }
+    "status": "NOT_FILLED",
+    "entry_date": "2026-12-07"
+   },
+   "last_price": 458.57
   },
   {
    "strategy": "A",
@@ -148,8 +150,10 @@
    "below_sma5_atr": 0.52,
    "score": -4.615,
    "result": {
-    "status": "PENDING"
-   }
+    "status": "NOT_FILLED",
+    "entry_date": "2026-12-07"
+   },
+   "last_price": 349.46
   },
   {
    "strategy": "A",
@@ -168,9 +172,111 @@
    "below_sma5_atr": 0.61,
    "score": -4.871,
    "result": {
+    "status": "NOT_FILLED",
+    "entry_date": "2026-12-07"
+   },
+   "last_price": 337.24
+  },
+  {
+   "strategy": "A",
+   "signal_date": "2026-12-07",
+   "symbol": "AMP",
+   "name": "Ameriprise Financial",
+   "sector": "Financials",
+   "close": 492.94,
+   "entry": 486.59,
+   "stop": 477.07,
+   "target": 500.87,
+   "risk": 9.5212,
+   "risk_pct": 1.96,
+   "reward_pct": 2.94,
+   "rsi2": 2.4,
+   "below_sma5_atr": 0.47,
+   "score": -2.417,
+   "result": {
+    "status": "PENDING"
+   }
+  },
+  {
+   "strategy": "A",
+   "signal_date": "2026-12-07",
+   "symbol": "PRU",
+   "name": "Prudential Financial",
+   "sector": "Financials",
+   "close": 117.89,
+   "entry": 116.51,
+   "stop": 114.44,
+   "target": 119.61,
+   "risk": 2.0694,
+   "risk_pct": 1.78,
+   "reward_pct": 2.66,
+   "rsi2": 3.1,
+   "below_sma5_atr": 0.64,
+   "score": -3.096,
+   "result": {
+    "status": "PENDING"
+   }
+  },
+  {
+   "strategy": "A",
+   "signal_date": "2026-12-07",
+   "symbol": "BLK",
+   "name": "BlackRock",
+   "sector": "Financials",
+   "close": 1134.03,
+   "entry": 1119.05,
+   "stop": 1096.58,
+   "target": 1152.75,
+   "risk": 22.4674,
+   "risk_pct": 2.01,
+   "reward_pct": 3.01,
+   "rsi2": 3.8,
+   "below_sma5_atr": 0.67,
+   "score": -3.812,
+   "result": {
+    "status": "PENDING"
+   }
+  },
+  {
+   "strategy": "A",
+   "signal_date": "2026-12-07",
+   "symbol": "XLY",
+   "name": "Consumer Discretionary Select Sector SPDR",
+   "sector": "ETF",
+   "close": 117.33,
+   "entry": 116.09,
+   "stop": 114.22,
+   "target": 118.88,
+   "risk": 1.8652,
+   "risk_pct": 1.61,
+   "reward_pct": 2.41,
+   "rsi2": 3.9,
+   "below_sma5_atr": 1.14,
+   "score": -3.946,
+   "result": {
+    "status": "PENDING"
+   }
+  },
+  {
+   "strategy": "A",
+   "signal_date": "2026-12-07",
+   "symbol": "RL",
+   "name": "Ralph Lauren Corporation",
+   "sector": "Consumer Discretionary",
+   "close": 387.79,
+   "entry": 381.42,
+   "stop": 371.86,
+   "target": 395.75,
+   "risk": 9.5564,
+   "risk_pct": 2.51,
+   "reward_pct": 3.76,
+   "rsi2": 4.2,
+   "below_sma5_atr": 1.1,
+   "score": -4.197,
+   "result": {
     "status": "PENDING"
    }
   }
  ],
- "updated": "2026-12-05T03:01:22+00:00"
+ "updated": "2026-12-08T07:15:46+00:00"
 }
