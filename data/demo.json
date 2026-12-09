@@ -21,7 +21,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-11-23"
    },
-   "last_price": 245.61
+   "last_price": 244.96
   },
   {
    "strategy": "A",
@@ -43,7 +43,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-11-23"
    },
-   "last_price": 53.04
+   "last_price": 52.89
   },
   {
    "strategy": "A",
@@ -65,7 +65,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-11-23"
    },
-   "last_price": 481.26
+   "last_price": 481.12
   },
   {
    "strategy": "A",
@@ -87,7 +87,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-11-23"
    },
-   "last_price": 28.92
+   "last_price": 28.73
   },
   {
    "strategy": "A",
@@ -109,7 +109,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-11-23"
    },
-   "last_price": 1134.03
+   "last_price": 1135.08
   },
   {
    "strategy": "A",
@@ -131,7 +131,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-12-07"
    },
-   "last_price": 458.57
+   "last_price": 476.88
   },
   {
    "strategy": "A",
@@ -153,7 +153,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-12-07"
    },
-   "last_price": 349.46
+   "last_price": 354.05
   },
   {
    "strategy": "A",
@@ -175,7 +175,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-12-07"
    },
-   "last_price": 337.24
+   "last_price": 336.02
   },
   {
    "strategy": "A",
@@ -194,8 +194,10 @@
    "below_sma5_atr": 0.47,
    "score": -2.417,
    "result": {
-    "status": "PENDING"
-   }
+    "status": "NOT_FILLED",
+    "entry_date": "2026-12-08"
+   },
+   "last_price": 494.81
   },
   {
    "strategy": "A",
@@ -214,8 +216,10 @@
    "below_sma5_atr": 0.64,
    "score": -3.096,
    "result": {
-    "status": "PENDING"
-   }
+    "status": "NOT_FILLED",
+    "entry_date": "2026-12-08"
+   },
+   "last_price": 117.51
   },
   {
    "strategy": "A",
@@ -234,8 +238,18 @@
    "below_sma5_atr": 0.67,
    "score": -3.812,
    "result": {
-    "status": "PENDING"
-   }
+    "status": "OPEN",
+    "entry_date": "2026-12-08",
+    "fill": 1119.6095,
+    "stop": 1097.1421,
+    "target": 1153.3106,
+    "exit_date": "2026-12-08",
+    "exit": 1135.08,
+    "R": 0.6886,
+    "ret": 0.0138,
+    "days_held": 1
+   },
+   "last_price": 1135.08
   },
   {
    "strategy": "A",
@@ -254,8 +268,10 @@
    "below_sma5_atr": 1.14,
    "score": -3.946,
    "result": {
-    "status": "PENDING"
-   }
+    "status": "NOT_FILLED",
+    "entry_date": "2026-12-08"
+   },
+   "last_price": 117.19
   },
   {
    "strategy": "A",
@@ -274,9 +290,11 @@
    "below_sma5_atr": 1.1,
    "score": -4.197,
    "result": {
-    "status": "PENDING"
-   }
+    "status": "NOT_FILLED",
+    "entry_date": "2026-12-08"
+   },
+   "last_price": 392.07
   }
  ],
- "updated": "2026-12-08T07:15:46+00:00"
+ "updated": "2026-12-09T06:03:53+00:00"
 }

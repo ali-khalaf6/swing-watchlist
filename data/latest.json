@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-08T07:15:46+00:00",
- "signal_date": "2026-12-07",
+ "generated_at": "2026-12-09T06:03:53+00:00",
+ "signal_date": "2026-12-08",
  "market": {
-  "spy_close": 721.14,
-  "spy_sma200": 734.81,
-  "spy_rsi2": 6.3,
+  "spy_close": 724.36,
+  "spy_sma200": 735.02,
+  "spy_rsi2": 36.7,
   "spy_up200": false
  },
  "strategies": {
@@ -17,84 +17,8 @@
   "A": {
    "name": "Market-dip RSI(2)",
    "rr": 1.5,
-   "market_ok": true,
-   "picks": [
-    {
-     "symbol": "AMP",
-     "name": "Ameriprise Financial",
-     "sector": "Financials",
-     "close": 492.94,
-     "entry": 486.59,
-     "stop": 477.07,
-     "target": 500.87,
-     "risk": 9.5212,
-     "risk_pct": 1.96,
-     "reward_pct": 2.94,
-     "rsi2": 2.4,
-     "below_sma5_atr": 0.47,
-     "score": -2.417
-    },
-    {
-     "symbol": "PRU",
-     "name": "Prudential Financial",
-     "sector": "Financials",
-     "close": 117.89,
-     "entry": 116.51,
-     "stop": 114.44,
-     "target": 119.61,
-     "risk": 2.0694,
-     "risk_pct": 1.78,
-     "reward_pct": 2.66,
-     "rsi2": 3.1,
-     "below_sma5_atr": 0.64,
-     "score": -3.096
-    },
-    {
-     "symbol": "BLK",
-     "name": "BlackRock",
-     "sector": "Financials",
-     "close": 1134.03,
-     "entry": 1119.05,
-     "stop": 1096.58,
-     "target": 1152.75,
-     "risk": 22.4674,
-     "risk_pct": 2.01,
-     "reward_pct": 3.01,
-     "rsi2": 3.8,
-     "below_sma5_atr": 0.67,
-     "score": -3.812
-    },
-    {
-     "symbol": "XLY",
-     "name": "Consumer Discretionary Select Sector SPDR",
-     "sector": "ETF",
-     "close": 117.33,
-     "entry": 116.09,
-     "stop": 114.22,
-     "target": 118.88,
-     "risk": 1.8652,
-     "risk_pct": 1.61,
-     "reward_pct": 2.41,
-     "rsi2": 3.9,
-     "below_sma5_atr": 1.14,
-     "score": -3.946
-    },
-    {
-     "symbol": "RL",
-     "name": "Ralph Lauren Corporation",
-     "sector": "Consumer Discretionary",
-     "close": 387.79,
-     "entry": 381.42,
-     "stop": 371.86,
-     "target": 395.75,
-     "risk": 9.5564,
-     "risk_pct": 2.51,
-     "reward_pct": 3.76,
-     "rsi2": 4.2,
-     "below_sma5_atr": 1.1,
-     "score": -4.197
-    }
-   ]
+   "market_ok": false,
+   "picks": []
   }
  }
 }
