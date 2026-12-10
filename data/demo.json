@@ -21,7 +21,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-11-23"
    },
-   "last_price": 244.96
+   "last_price": 245.3
   },
   {
    "strategy": "A",
@@ -43,7 +43,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-11-23"
    },
-   "last_price": 52.89
+   "last_price": 53.44
   },
   {
    "strategy": "A",
@@ -65,7 +65,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-11-23"
    },
-   "last_price": 481.12
+   "last_price": 481.92
   },
   {
    "strategy": "A",
@@ -87,7 +87,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-11-23"
    },
-   "last_price": 28.73
+   "last_price": 28.37
   },
   {
    "strategy": "A",
@@ -109,7 +109,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-11-23"
    },
-   "last_price": 1135.08
+   "last_price": 1139.51
   },
   {
    "strategy": "A",
@@ -131,7 +131,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-12-07"
    },
-   "last_price": 476.88
+   "last_price": 457.89
   },
   {
    "strategy": "A",
@@ -153,7 +153,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-12-07"
    },
-   "last_price": 354.05
+   "last_price": 352.27
   },
   {
    "strategy": "A",
@@ -175,7 +175,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-12-07"
    },
-   "last_price": 336.02
+   "last_price": 332.96
   },
   {
    "strategy": "A",
@@ -197,7 +197,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-12-08"
    },
-   "last_price": 494.81
+   "last_price": 490.1
   },
   {
    "strategy": "A",
@@ -219,7 +219,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-12-08"
    },
-   "last_price": 117.51
+   "last_price": 117.65
   },
   {
    "strategy": "A",
@@ -243,13 +243,13 @@
     "fill": 1119.6095,
     "stop": 1097.1421,
     "target": 1153.3106,
-    "exit_date": "2026-12-08",
-    "exit": 1135.08,
-    "R": 0.6886,
-    "ret": 0.0138,
-    "days_held": 1
+    "exit_date": "2026-12-09",
+    "exit": 1139.51,
+    "R": 0.8857,
+    "ret": 0.0178,
+    "days_held": 2
    },
-   "last_price": 1135.08
+   "last_price": 1139.51
   },
   {
    "strategy": "A",
@@ -271,7 +271,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-12-08"
    },
-   "last_price": 117.19
+   "last_price": 116.71
   },
   {
    "strategy": "A",
@@ -293,8 +293,8 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-12-08"
    },
-   "last_price": 392.07
+   "last_price": 391.92
   }
  ],
- "updated": "2026-12-09T06:03:53+00:00"
+ "updated": "2026-12-10T09:55:49+00:00"
 }
