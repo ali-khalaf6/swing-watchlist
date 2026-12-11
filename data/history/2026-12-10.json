@@ -1,0 +1,100 @@
+{
+ "generated_at": "2026-12-11T11:06:49+00:00",
+ "signal_date": "2026-12-10",
+ "market": {
+  "spy_close": 703.5,
+  "spy_sma200": 735.26,
+  "spy_rsi2": 4.6,
+  "spy_up200": false
+ },
+ "strategies": {
+  "C": {
+   "name": "Market-dip stretch",
+   "rr": 2.0,
+   "market_ok": false,
+   "picks": []
+  },
+  "A": {
+   "name": "Market-dip RSI(2)",
+   "rr": 1.5,
+   "market_ok": true,
+   "picks": [
+    {
+     "symbol": "SBUX",
+     "name": "Starbucks",
+     "sector": "Consumer Discretionary",
+     "close": 104.19,
+     "entry": 102.82,
+     "stop": 100.76,
+     "target": 105.91,
+     "risk": 2.0585,
+     "risk_pct": 2.0,
+     "reward_pct": 3.0,
+     "rsi2": 0.4,
+     "below_sma5_atr": 1.35,
+     "score": -0.371
+    },
+    {
+     "symbol": "EG",
+     "name": "Everest Group",
+     "sector": "Financials",
+     "close": 402.44,
+     "entry": 397.94,
+     "stop": 391.18,
+     "target": 408.07,
+     "risk": 6.7571,
+     "risk_pct": 1.7,
+     "reward_pct": 2.55,
+     "rsi2": 0.4,
+     "below_sma5_atr": 1.09,
+     "score": -0.445
+    },
+    {
+     "symbol": "GPN",
+     "name": "Global Payments",
+     "sector": "Financials",
+     "close": 86.48,
+     "entry": 84.5,
+     "stop": 81.52,
+     "target": 88.96,
+     "risk": 2.975,
+     "risk_pct": 3.52,
+     "reward_pct": 5.28,
+     "rsi2": 0.6,
+     "below_sma5_atr": 1.42,
+     "score": -0.628
+    },
+    {
+     "symbol": "UNP",
+     "name": "Union Pacific Corporation",
+     "sector": "Industrials",
+     "close": 284.58,
+     "entry": 281.35,
+     "stop": 276.5,
+     "target": 288.62,
+     "risk": 4.8489,
+     "risk_pct": 1.72,
+     "reward_pct": 2.59,
+     "rsi2": 0.7,
+     "below_sma5_atr": 1.55,
+     "score": -0.676
+    },
+    {
+     "symbol": "EVRG",
+     "name": "Evergy",
+     "sector": "Utilities",
+     "close": 83.56,
+     "entry": 82.85,
+     "stop": 81.78,
+     "target": 84.45,
+     "risk": 1.0691,
+     "risk_pct": 1.29,
+     "reward_pct": 1.94,
+     "rsi2": 0.7,
+     "below_sma5_atr": 1.8,
+     "score": -0.697
+    }
+   ]
+  }
+ }
+}

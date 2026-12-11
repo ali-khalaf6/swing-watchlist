@@ -21,7 +21,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-11-23"
    },
-   "last_price": 245.3
+   "last_price": 238.67
   },
   {
    "strategy": "A",
@@ -43,7 +43,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-11-23"
    },
-   "last_price": 53.44
+   "last_price": 51.69
   },
   {
    "strategy": "A",
@@ -65,7 +65,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-11-23"
    },
-   "last_price": 481.92
+   "last_price": 471.67
   },
   {
    "strategy": "A",
@@ -87,7 +87,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-11-23"
    },
-   "last_price": 28.37
+   "last_price": 28.05
   },
   {
    "strategy": "A",
@@ -109,7 +109,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-11-23"
    },
-   "last_price": 1139.51
+   "last_price": 1091.06
   },
   {
    "strategy": "A",
@@ -131,7 +131,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-12-07"
    },
-   "last_price": 457.89
+   "last_price": 441.6
   },
   {
    "strategy": "A",
@@ -153,7 +153,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-12-07"
    },
-   "last_price": 352.27
+   "last_price": 341.43
   },
   {
    "strategy": "A",
@@ -175,7 +175,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-12-07"
    },
-   "last_price": 332.96
+   "last_price": 321.5
   },
   {
    "strategy": "A",
@@ -197,7 +197,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-12-08"
    },
-   "last_price": 490.1
+   "last_price": 475.03
   },
   {
    "strategy": "A",
@@ -219,7 +219,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-12-08"
    },
-   "last_price": 117.65
+   "last_price": 109.08
   },
   {
    "strategy": "A",
@@ -238,18 +238,18 @@
    "below_sma5_atr": 0.67,
    "score": -3.812,
    "result": {
-    "status": "OPEN",
+    "status": "STOP",
     "entry_date": "2026-12-08",
     "fill": 1119.6095,
     "stop": 1097.1421,
     "target": 1153.3106,
-    "exit_date": "2026-12-09",
-    "exit": 1139.51,
-    "R": 0.8857,
-    "ret": 0.0178,
-    "days_held": 2
+    "exit_date": "2026-12-10",
+    "exit": 1097.1421,
+    "R": -1.0,
+    "ret": -0.0201,
+    "days_held": 3
    },
-   "last_price": 1139.51
+   "last_price": 1091.06
   },
   {
    "strategy": "A",
@@ -271,7 +271,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-12-08"
    },
-   "last_price": 116.71
+   "last_price": 114.36
   },
   {
    "strategy": "A",
@@ -293,8 +293,108 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-12-08"
    },
-   "last_price": 391.92
+   "last_price": 381.82
+  },
+  {
+   "strategy": "A",
+   "signal_date": "2026-12-10",
+   "symbol": "SBUX",
+   "name": "Starbucks",
+   "sector": "Consumer Discretionary",
+   "close": 104.19,
+   "entry": 102.82,
+   "stop": 100.76,
+   "target": 105.91,
+   "risk": 2.0585,
+   "risk_pct": 2.0,
+   "reward_pct": 3.0,
+   "rsi2": 0.4,
+   "below_sma5_atr": 1.35,
+   "score": -0.371,
+   "result": {
+    "status": "PENDING"
+   }
+  },
+  {
+   "strategy": "A",
+   "signal_date": "2026-12-10",
+   "symbol": "EG",
+   "name": "Everest Group",
+   "sector": "Financials",
+   "close": 402.44,
+   "entry": 397.94,
+   "stop": 391.18,
+   "target": 408.07,
+   "risk": 6.7571,
+   "risk_pct": 1.7,
+   "reward_pct": 2.55,
+   "rsi2": 0.4,
+   "below_sma5_atr": 1.09,
+   "score": -0.445,
+   "result": {
+    "status": "PENDING"
+   }
+  },
+  {
+   "strategy": "A",
+   "signal_date": "2026-12-10",
+   "symbol": "GPN",
+   "name": "Global Payments",
+   "sector": "Financials",
+   "close": 86.48,
+   "entry": 84.5,
+   "stop": 81.52,
+   "target": 88.96,
+   "risk": 2.975,
+   "risk_pct": 3.52,
+   "reward_pct": 5.28,
+   "rsi2": 0.6,
+   "below_sma5_atr": 1.42,
+   "score": -0.628,
+   "result": {
+    "status": "PENDING"
+   }
+  },
+  {
+   "strategy": "A",
+   "signal_date": "2026-12-10",
+   "symbol": "UNP",
+   "name": "Union Pacific Corporation",
+   "sector": "Industrials",
+   "close": 284.58,
+   "entry": 281.35,
+   "stop": 276.5,
+   "target": 288.62,
+   "risk": 4.8489,
+   "risk_pct": 1.72,
+   "reward_pct": 2.59,
+   "rsi2": 0.7,
+   "below_sma5_atr": 1.55,
+   "score": -0.676,
+   "result": {
+    "status": "PENDING"
+   }
+  },
+  {
+   "strategy": "A",
+   "signal_date": "2026-12-10",
+   "symbol": "EVRG",
+   "name": "Evergy",
+   "sector": "Utilities",
+   "close": 83.56,
+   "entry": 82.85,
+   "stop": 81.78,
+   "target": 84.45,
+   "risk": 1.0691,
+   "risk_pct": 1.29,
+   "reward_pct": 1.94,
+   "rsi2": 0.7,
+   "below_sma5_atr": 1.8,
+   "score": -0.697,
+   "result": {
+    "status": "PENDING"
+   }
   }
  ],
- "updated": "2026-12-10T09:55:49+00:00"
+ "updated": "2026-12-11T11:06:49+00:00"
 }
