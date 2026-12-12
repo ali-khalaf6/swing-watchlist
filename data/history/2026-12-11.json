@@ -1,0 +1,100 @@
+{
+ "generated_at": "2026-12-12T11:26:34+00:00",
+ "signal_date": "2026-12-11",
+ "market": {
+  "spy_close": 705.29,
+  "spy_sma200": 735.34,
+  "spy_rsi2": 17.0,
+  "spy_up200": false
+ },
+ "strategies": {
+  "C": {
+   "name": "Market-dip stretch",
+   "rr": 2.0,
+   "market_ok": false,
+   "picks": []
+  },
+  "A": {
+   "name": "Market-dip RSI(2)",
+   "rr": 1.5,
+   "market_ok": true,
+   "picks": [
+    {
+     "symbol": "EG",
+     "name": "Everest Group",
+     "sector": "Financials",
+     "close": 388.3,
+     "entry": 383.58,
+     "stop": 376.51,
+     "target": 394.19,
+     "risk": 7.0726,
+     "risk_pct": 1.84,
+     "reward_pct": 2.77,
+     "rsi2": 0.1,
+     "below_sma5_atr": 1.95,
+     "score": -0.132
+    },
+    {
+     "symbol": "HPQ",
+     "name": "HP Inc.",
+     "sector": "Information Technology",
+     "close": 28.39,
+     "entry": 27.65,
+     "stop": 26.53,
+     "target": 29.32,
+     "risk": 1.1172,
+     "risk_pct": 4.04,
+     "reward_pct": 6.06,
+     "rsi2": 0.6,
+     "below_sma5_atr": 1.25,
+     "score": -0.649
+    },
+    {
+     "symbol": "WEC",
+     "name": "WEC Energy Group",
+     "sector": "Utilities",
+     "close": 115.05,
+     "entry": 114.1,
+     "stop": 112.68,
+     "target": 116.23,
+     "risk": 1.4208,
+     "risk_pct": 1.25,
+     "reward_pct": 1.87,
+     "rsi2": 0.7,
+     "below_sma5_atr": 1.4,
+     "score": -0.668
+    },
+    {
+     "symbol": "WRB",
+     "name": "W. R. Berkley Corporation",
+     "sector": "Financials",
+     "close": 73.28,
+     "entry": 72.49,
+     "stop": 71.3,
+     "target": 74.27,
+     "risk": 1.1858,
+     "risk_pct": 1.64,
+     "reward_pct": 2.45,
+     "rsi2": 1.0,
+     "below_sma5_atr": 1.65,
+     "score": -0.992
+    },
+    {
+     "symbol": "CPAY",
+     "name": "Corpay",
+     "sector": "Financials",
+     "close": 436.07,
+     "entry": 429.27,
+     "stop": 419.07,
+     "target": 444.57,
+     "risk": 10.199,
+     "risk_pct": 2.38,
+     "reward_pct": 3.56,
+     "rsi2": 1.0,
+     "below_sma5_atr": 1.34,
+     "score": -1.015
+    }
+   ]
+  }
+ }
+}

@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-11T11:06:49+00:00",
+ "generated_at": "2026-12-12T11:26:34+00:00",
  "from": "2017-01-01",
- "to": "2026-12-10",
+ "to": "2026-12-11",
  "split": "2023-01-01",
  "universe_size": 514,
  "strategies": {
@@ -752,17 +752,17 @@
    "entry_atr": 0.5,
    "summary": "Stock in a long-term uptrend with RSI(2) under 5 (deeply oversold for 2 days), on a day the whole market is dipping (SPY RSI(2) < 20).",
    "all": {
-    "n": 1540,
+    "n": 1543,
     "wins": 694,
-    "losses": 827,
+    "losses": 830,
     "time_exits": 19,
-    "win_rate": 0.45064935064935063,
-    "loss_rate": 0.537012987012987,
-    "time_rate": 0.012337662337662338,
-    "avg_R": 0.12289355457540546,
-    "avg_ret": 0.003014536561957021,
-    "profit_factor": 1.2202714472756113,
-    "avg_days": 2.7831168831168833
+    "win_rate": 0.4497731691510045,
+    "loss_rate": 0.5379131561892417,
+    "time_rate": 0.012313674659753726,
+    "avg_R": 0.12071035258984084,
+    "avg_ret": 0.002980262649277571,
+    "profit_factor": 1.2160255222284702,
+    "avg_days": 2.779650032404407
    },
    "design": {
     "n": 862,
@@ -778,17 +778,17 @@
     "avg_days": 2.6194895591647334
    },
    "validation": {
-    "n": 678,
+    "n": 681,
     "wins": 311,
-    "losses": 358,
+    "losses": 361,
     "time_exits": 9,
-    "win_rate": 0.45870206489675514,
-    "loss_rate": 0.528023598820059,
-    "time_rate": 0.01327433628318584,
-    "avg_R": 0.13945529822734973,
-    "avg_ret": 0.003396541710423575,
-    "profit_factor": 1.253111005137234,
-    "avg_days": 2.9911504424778763
+    "win_rate": 0.4566813509544787,
+    "loss_rate": 0.5301027900146843,
+    "time_rate": 0.013215859030837005,
+    "avg_R": 0.13443567136291207,
+    "avg_ret": 0.0033172015302329874,
+    "profit_factor": 1.2431274954692382,
+    "avg_days": 2.9823788546255505
    },
    "by_year": {
     "2017": {
@@ -909,20 +909,90 @@
      "avg_days": 2.6625
     },
     "2026": {
-     "n": 153,
+     "n": 156,
      "wins": 68,
-     "losses": 83,
+     "losses": 86,
      "time_exits": 2,
-     "win_rate": 0.4444444444444444,
-     "loss_rate": 0.5424836601307189,
-     "time_rate": 0.013071895424836602,
-     "avg_R": 0.10737500048699027,
-     "avg_ret": 0.0008045718195386825,
-     "profit_factor": 1.1913491692187461,
-     "avg_days": 2.8627450980392157
+     "win_rate": 0.4358974358974359,
+     "loss_rate": 0.5512820512820513,
+     "time_rate": 0.01282051282051282,
+     "avg_R": 0.08607932740070193,
+     "avg_ret": 0.0005080669923775549,
+     "profit_factor": 1.1511260176041225,
+     "avg_days": 2.826923076923077
     }
    },
    "recent": [
+    {
+     "status": "OPEN",
+     "entry_date": "2026-12-11",
+     "fill": 28.6034,
+     "stop": 27.462,
+     "target": 30.3155,
+     "exit_date": "2026-12-11",
+     "exit": 28.39,
+     "R": -0.1869,
+     "ret": -0.0075,
+     "days_held": 1,
+     "symbol": "HPQ",
+     "signal_date": "2026-12-10"
+    },
+    {
+     "status": "STOP",
+     "entry_date": "2026-12-11",
+     "fill": 65.0962,
+     "stop": 64.1867,
+     "target": 66.4605,
+     "exit_date": "2026-12-11",
+     "exit": 64.1867,
+     "R": -1.0,
+     "ret": -0.014,
+     "days_held": 1,
+     "symbol": "D",
+     "signal_date": "2026-12-10"
+    },
+    {
+     "status": "STOP",
+     "entry_date": "2026-12-11",
+     "fill": 82.8887,
+     "stop": 81.8197,
+     "target": 84.4923,
+     "exit_date": "2026-12-11",
+     "exit": 81.8197,
+     "R": -1.0,
+     "ret": -0.0129,
+     "days_held": 1,
+     "symbol": "EVRG",
+     "signal_date": "2026-12-10"
+    },
+    {
+     "status": "STOP",
+     "entry_date": "2026-12-11",
+     "fill": 398.1343,
+     "stop": 391.3772,
+     "target": 408.2699,
+     "exit_date": "2026-12-11",
+     "exit": 391.3772,
+     "R": -1.0,
+     "ret": -0.017,
+     "days_held": 1,
+     "symbol": "EG",
+     "signal_date": "2026-12-10"
+    },
+    {
+     "status": "OPEN",
+     "entry_date": "2026-12-11",
+     "fill": 102.8691,
+     "stop": 100.8106,
+     "target": 105.9568,
+     "exit_date": "2026-12-11",
+     "exit": 102.76,
+     "R": -0.053,
+     "ret": -0.0011,
+     "days_held": 1,
+     "symbol": "SBUX",
+     "signal_date": "2026-12-10"
+    },
     {
      "status": "STOP",
      "entry_date": "2026-12-08",
@@ -1412,76 +1482,6 @@
      "days_held": 2,
      "symbol": "IBKR",
      "signal_date": "2026-09-30"
-    },
-    {
-     "status": "STOP",
-     "entry_date": "2026-10-01",
-     "fill": 143.2151,
-     "stop": 140.9854,
-     "target": 146.5597,
-     "exit_date": "2026-10-01",
-     "exit": 140.9854,
-     "R": -1.0,
-     "ret": -0.0156,
-     "days_held": 1,
-     "symbol": "BNY",
-     "signal_date": "2026-09-30"
-    },
-    {
-     "status": "TARGET",
-     "entry_date": "2026-10-01",
-     "fill": 78.287,
-     "stop": 76.5887,
-     "target": 80.8343,
-     "exit_date": "2026-10-02",
-     "exit": 80.8343,
-     "R": 1.5,
-     "ret": 0.0325,
-     "days_held": 2,
-     "symbol": "ADM",
-     "signal_date": "2026-09-30"
-    },
-    {
-     "status": "TARGET",
-     "entry_date": "2026-10-01",
-     "fill": 164.1358,
-     "stop": 161.7416,
-     "target": 167.7272,
-     "exit_date": "2026-10-06",
-     "exit": 167.7272,
-     "R": 1.5,
-     "ret": 0.0219,
-     "days_held": 4,
-     "symbol": "GL",
-     "signal_date": "2026-09-30"
-    },
-    {
-     "status": "STOP",
-     "entry_date": "2026-10-01",
-     "fill": 384.1568,
-     "stop": 376.874,
-     "target": 395.081,
-     "exit_date": "2026-10-01",
-     "exit": 376.874,
-     "R": -1.0,
-     "ret": -0.019,
-     "days_held": 1,
-     "symbol": "ELV",
-     "signal_date": "2026-09-30"
-    },
-    {
-     "status": "TARGET",
-     "entry_date": "2026-09-17",
-     "fill": 23.1295,
-     "stop": 22.5113,
-     "target": 24.0567,
-     "exit_date": "2026-09-23",
-     "exit": 24.0567,
-     "R": 1.5,
-     "ret": 0.0401,
-     "days_held": 5,
-     "symbol": "BAX",
-     "signal_date": "2026-09-16"
     }
    ]
   }

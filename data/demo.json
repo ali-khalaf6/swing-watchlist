@@ -21,7 +21,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-11-23"
    },
-   "last_price": 238.67
+   "last_price": 240.99
   },
   {
    "strategy": "A",
@@ -43,7 +43,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-11-23"
    },
-   "last_price": 51.69
+   "last_price": 52.41
   },
   {
    "strategy": "A",
@@ -65,7 +65,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-11-23"
    },
-   "last_price": 471.67
+   "last_price": 472.32
   },
   {
    "strategy": "A",
@@ -87,7 +87,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-11-23"
    },
-   "last_price": 28.05
+   "last_price": 27.82
   },
   {
    "strategy": "A",
@@ -109,7 +109,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-11-23"
    },
-   "last_price": 1091.06
+   "last_price": 1087.12
   },
   {
    "strategy": "A",
@@ -131,7 +131,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-12-07"
    },
-   "last_price": 441.6
+   "last_price": 439.91
   },
   {
    "strategy": "A",
@@ -153,7 +153,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-12-07"
    },
-   "last_price": 341.43
+   "last_price": 338.65
   },
   {
    "strategy": "A",
@@ -175,7 +175,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-12-07"
    },
-   "last_price": 321.5
+   "last_price": 321.61
   },
   {
    "strategy": "A",
@@ -197,7 +197,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-12-08"
    },
-   "last_price": 475.03
+   "last_price": 466.84
   },
   {
    "strategy": "A",
@@ -219,7 +219,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-12-08"
    },
-   "last_price": 109.08
+   "last_price": 105.94
   },
   {
    "strategy": "A",
@@ -249,7 +249,7 @@
     "ret": -0.0201,
     "days_held": 3
    },
-   "last_price": 1091.06
+   "last_price": 1087.12
   },
   {
    "strategy": "A",
@@ -271,7 +271,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-12-08"
    },
-   "last_price": 114.36
+   "last_price": 115.27
   },
   {
    "strategy": "A",
@@ -293,7 +293,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-12-08"
    },
-   "last_price": 381.82
+   "last_price": 390.64
   },
   {
    "strategy": "A",
@@ -312,8 +312,18 @@
    "below_sma5_atr": 1.35,
    "score": -0.371,
    "result": {
-    "status": "PENDING"
-   }
+    "status": "OPEN",
+    "entry_date": "2026-12-11",
+    "fill": 102.8714,
+    "stop": 100.8129,
+    "target": 105.9592,
+    "exit_date": "2026-12-11",
+    "exit": 102.76,
+    "R": -0.0541,
+    "ret": -0.0011,
+    "days_held": 1
+   },
+   "last_price": 102.76
   },
   {
    "strategy": "A",
@@ -332,8 +342,18 @@
    "below_sma5_atr": 1.09,
    "score": -0.445,
    "result": {
-    "status": "PENDING"
-   }
+    "status": "STOP",
+    "entry_date": "2026-12-11",
+    "fill": 398.139,
+    "stop": 391.3819,
+    "target": 408.2746,
+    "exit_date": "2026-12-11",
+    "exit": 391.3819,
+    "R": -1.0,
+    "ret": -0.017,
+    "days_held": 1
+   },
+   "last_price": 388.3
   },
   {
    "strategy": "A",
@@ -352,8 +372,10 @@
    "below_sma5_atr": 1.42,
    "score": -0.628,
    "result": {
-    "status": "PENDING"
-   }
+    "status": "NOT_FILLED",
+    "entry_date": "2026-12-11"
+   },
+   "last_price": 86.78
   },
   {
    "strategy": "A",
@@ -372,8 +394,10 @@
    "below_sma5_atr": 1.55,
    "score": -0.676,
    "result": {
-    "status": "PENDING"
-   }
+    "status": "NOT_FILLED",
+    "entry_date": "2026-12-11"
+   },
+   "last_price": 286.6
   },
   {
    "strategy": "A",
@@ -392,9 +416,119 @@
    "below_sma5_atr": 1.8,
    "score": -0.697,
    "result": {
+    "status": "STOP",
+    "entry_date": "2026-12-11",
+    "fill": 82.8914,
+    "stop": 81.8223,
+    "target": 84.4951,
+    "exit_date": "2026-12-11",
+    "exit": 81.8223,
+    "R": -1.0,
+    "ret": -0.0129,
+    "days_held": 1
+   },
+   "last_price": 81.48
+  },
+  {
+   "strategy": "A",
+   "signal_date": "2026-12-11",
+   "symbol": "EG",
+   "name": "Everest Group",
+   "sector": "Financials",
+   "close": 388.3,
+   "entry": 383.58,
+   "stop": 376.51,
+   "target": 394.19,
+   "risk": 7.0726,
+   "risk_pct": 1.84,
+   "reward_pct": 2.77,
+   "rsi2": 0.1,
+   "below_sma5_atr": 1.95,
+   "score": -0.132,
+   "result": {
+    "status": "PENDING"
+   }
+  },
+  {
+   "strategy": "A",
+   "signal_date": "2026-12-11",
+   "symbol": "HPQ",
+   "name": "HP Inc.",
+   "sector": "Information Technology",
+   "close": 28.39,
+   "entry": 27.65,
+   "stop": 26.53,
+   "target": 29.32,
+   "risk": 1.1172,
+   "risk_pct": 4.04,
+   "reward_pct": 6.06,
+   "rsi2": 0.6,
+   "below_sma5_atr": 1.25,
+   "score": -0.649,
+   "result": {
+    "status": "PENDING"
+   }
+  },
+  {
+   "strategy": "A",
+   "signal_date": "2026-12-11",
+   "symbol": "WEC",
+   "name": "WEC Energy Group",
+   "sector": "Utilities",
+   "close": 115.05,
+   "entry": 114.1,
+   "stop": 112.68,
+   "target": 116.23,
+   "risk": 1.4208,
+   "risk_pct": 1.25,
+   "reward_pct": 1.87,
+   "rsi2": 0.7,
+   "below_sma5_atr": 1.4,
+   "score": -0.668,
+   "result": {
+    "status": "PENDING"
+   }
+  },
+  {
+   "strategy": "A",
+   "signal_date": "2026-12-11",
+   "symbol": "WRB",
+   "name": "W. R. Berkley Corporation",
+   "sector": "Financials",
+   "close": 73.28,
+   "entry": 72.49,
+   "stop": 71.3,
+   "target": 74.27,
+   "risk": 1.1858,
+   "risk_pct": 1.64,
+   "reward_pct": 2.45,
+   "rsi2": 1.0,
+   "below_sma5_atr": 1.65,
+   "score": -0.992,
+   "result": {
+    "status": "PENDING"
+   }
+  },
+  {
+   "strategy": "A",
+   "signal_date": "2026-12-11",
+   "symbol": "CPAY",
+   "name": "Corpay",
+   "sector": "Financials",
+   "close": 436.07,
+   "entry": 429.27,
+   "stop": 419.07,
+   "target": 444.57,
+   "risk": 10.199,
+   "risk_pct": 2.38,
+   "reward_pct": 3.56,
+   "rsi2": 1.0,
+   "below_sma5_atr": 1.34,
+   "score": -1.015,
+   "result": {
     "status": "PENDING"
    }
   }
  ],
- "updated": "2026-12-11T11:06:49+00:00"
+ "updated": "2026-12-12T11:26:34+00:00"
 }
