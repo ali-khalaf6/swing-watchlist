@@ -1,0 +1,100 @@
+{
+ "generated_at": "2026-12-16T09:36:57+00:00",
+ "signal_date": "2026-12-14",
+ "market": {
+  "spy_close": 697.43,
+  "spy_sma200": 735.39,
+  "spy_rsi2": 8.0,
+  "spy_up200": false
+ },
+ "strategies": {
+  "C": {
+   "name": "Market-dip stretch",
+   "rr": 2.0,
+   "market_ok": false,
+   "picks": []
+  },
+  "A": {
+   "name": "Market-dip RSI(2)",
+   "rr": 1.5,
+   "market_ok": true,
+   "picks": [
+    {
+     "symbol": "EG",
+     "name": "Everest Group",
+     "sector": "Financials",
+     "close": 388.36,
+     "entry": 383.76,
+     "stop": 376.85,
+     "target": 394.11,
+     "risk": 6.9044,
+     "risk_pct": 1.8,
+     "reward_pct": 2.7,
+     "rsi2": 0.7,
+     "below_sma5_atr": 1.39,
+     "score": -0.724
+    },
+    {
+     "symbol": "ROP",
+     "name": "Roper Technologies",
+     "sector": "Information Technology",
+     "close": 456.88,
+     "entry": 450.78,
+     "stop": 441.63,
+     "target": 464.51,
+     "risk": 9.152,
+     "risk_pct": 2.03,
+     "reward_pct": 3.05,
+     "rsi2": 0.8,
+     "below_sma5_atr": 1.36,
+     "score": -0.828
+    },
+    {
+     "symbol": "CPAY",
+     "name": "Corpay",
+     "sector": "Financials",
+     "close": 434.78,
+     "entry": 428.24,
+     "stop": 418.43,
+     "target": 442.95,
+     "risk": 9.8075,
+     "risk_pct": 2.29,
+     "reward_pct": 3.44,
+     "rsi2": 0.9,
+     "below_sma5_atr": 1.03,
+     "score": -0.894
+    },
+    {
+     "symbol": "ERIE",
+     "name": "Erie Indemnity",
+     "sector": "Financials",
+     "close": 262.71,
+     "entry": 258.79,
+     "stop": 252.9,
+     "target": 267.62,
+     "risk": 5.8867,
+     "risk_pct": 2.27,
+     "reward_pct": 3.41,
+     "rsi2": 0.9,
+     "below_sma5_atr": 0.9,
+     "score": -0.896
+    },
+    {
+     "symbol": "DUK",
+     "name": "Duke Energy",
+     "sector": "Utilities",
+     "close": 126.66,
+     "entry": 125.69,
+     "stop": 124.25,
+     "target": 127.87,
+     "risk": 1.4483,
+     "risk_pct": 1.15,
+     "reward_pct": 1.73,
+     "rsi2": 1.0,
+     "below_sma5_atr": 1.01,
+     "score": -0.996
+    }
+   ]
+  }
+ }
+}
