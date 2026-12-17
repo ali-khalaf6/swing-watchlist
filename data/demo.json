@@ -21,7 +21,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-11-23"
    },
-   "last_price": 238.82
+   "last_price": 233.57
   },
   {
    "strategy": "A",
@@ -43,7 +43,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-11-23"
    },
-   "last_price": 51.83
+   "last_price": 51.32
   },
   {
    "strategy": "A",
@@ -65,7 +65,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-11-23"
    },
-   "last_price": 474.83
+   "last_price": 464.08
   },
   {
    "strategy": "A",
@@ -87,7 +87,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-11-23"
    },
-   "last_price": 27.96
+   "last_price": 26.59
   },
   {
    "strategy": "A",
@@ -109,7 +109,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-11-23"
    },
-   "last_price": 1072.26
+   "last_price": 1061.13
   },
   {
    "strategy": "A",
@@ -131,7 +131,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-12-07"
    },
-   "last_price": 428.19
+   "last_price": 422.28
   },
   {
    "strategy": "A",
@@ -153,7 +153,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-12-07"
    },
-   "last_price": 332.67
+   "last_price": 327.68
   },
   {
    "strategy": "A",
@@ -175,7 +175,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-12-07"
    },
-   "last_price": 317.92
+   "last_price": 314.13
   },
   {
    "strategy": "A",
@@ -197,7 +197,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-12-08"
    },
-   "last_price": 463.87
+   "last_price": 455.24
   },
   {
    "strategy": "A",
@@ -219,7 +219,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-12-08"
    },
-   "last_price": 106.26
+   "last_price": 103.47
   },
   {
    "strategy": "A",
@@ -249,7 +249,7 @@
     "ret": -0.0201,
     "days_held": 3
    },
-   "last_price": 1072.26
+   "last_price": 1061.13
   },
   {
    "strategy": "A",
@@ -271,7 +271,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-12-08"
    },
-   "last_price": 115.43
+   "last_price": 113.66
   },
   {
    "strategy": "A",
@@ -293,7 +293,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-12-08"
    },
-   "last_price": 385.06
+   "last_price": 376.02
   },
   {
    "strategy": "A",
@@ -317,13 +317,13 @@
     "fill": 102.8714,
     "stop": 100.8129,
     "target": 105.9592,
-    "exit_date": "2026-12-14",
-    "exit": 104.43,
-    "R": 0.7571,
-    "ret": 0.0152,
-    "days_held": 2
+    "exit_date": "2026-12-15",
+    "exit": 102.9,
+    "R": 0.0139,
+    "ret": 0.0003,
+    "days_held": 3
    },
-   "last_price": 104.43
+   "last_price": 102.9
   },
   {
    "strategy": "A",
@@ -353,7 +353,7 @@
     "ret": -0.017,
     "days_held": 1
    },
-   "last_price": 388.36
+   "last_price": 386.92
   },
   {
    "strategy": "A",
@@ -375,7 +375,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-12-11"
    },
-   "last_price": 86.28
+   "last_price": 85.18
   },
   {
    "strategy": "A",
@@ -397,7 +397,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-12-11"
    },
-   "last_price": 284.2
+   "last_price": 279.53
   },
   {
    "strategy": "A",
@@ -427,7 +427,7 @@
     "ret": -0.0129,
     "days_held": 1
    },
-   "last_price": 81.31
+   "last_price": 80.54
   },
   {
    "strategy": "A",
@@ -449,7 +449,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-12-14"
    },
-   "last_price": 388.36
+   "last_price": 386.92
   },
   {
    "strategy": "A",
@@ -473,13 +473,13 @@
     "fill": 27.6638,
     "stop": 26.5466,
     "target": 29.3396,
-    "exit_date": "2026-12-14",
-    "exit": 27.52,
-    "R": -0.1287,
-    "ret": -0.0052,
-    "days_held": 1
+    "exit_date": "2026-12-15",
+    "exit": 27.34,
+    "R": -0.2899,
+    "ret": -0.0117,
+    "days_held": 2
    },
-   "last_price": 27.52
+   "last_price": 27.34
   },
   {
    "strategy": "A",
@@ -501,7 +501,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-12-14"
    },
-   "last_price": 115.17
+   "last_price": 113.71
   },
   {
    "strategy": "A",
@@ -525,13 +525,13 @@
     "fill": 72.4962,
     "stop": 71.3104,
     "target": 74.2749,
-    "exit_date": "2026-12-14",
-    "exit": 72.78,
-    "R": 0.2393,
-    "ret": 0.0039,
-    "days_held": 1
+    "exit_date": "2026-12-15",
+    "exit": 72.77,
+    "R": 0.2309,
+    "ret": 0.0038,
+    "days_held": 2
    },
-   "last_price": 72.78
+   "last_price": 72.77
   },
   {
    "strategy": "A",
@@ -553,7 +553,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-12-14"
    },
-   "last_price": 434.78
+   "last_price": 432.73
   },
   {
    "strategy": "A",
@@ -573,7 +573,8 @@
    "score": -0.287,
    "result": {
     "status": "PENDING"
-   }
+   },
+   "last_price": 106.38
   },
   {
    "strategy": "A",
@@ -593,7 +594,8 @@
    "score": -0.337,
    "result": {
     "status": "PENDING"
-   }
+   },
+   "last_price": 154.43
   },
   {
    "strategy": "A",
@@ -613,7 +615,8 @@
    "score": -0.343,
    "result": {
     "status": "PENDING"
-   }
+   },
+   "last_price": 90.98
   },
   {
    "strategy": "A",
@@ -633,7 +636,8 @@
    "score": -0.449,
    "result": {
     "status": "PENDING"
-   }
+   },
+   "last_price": 152.63
   },
   {
    "strategy": "A",
@@ -653,7 +657,8 @@
    "score": -0.511,
    "result": {
     "status": "PENDING"
-   }
+   },
+   "last_price": 1011.81
   },
   {
    "strategy": "A",
@@ -672,8 +677,18 @@
    "below_sma5_atr": 1.39,
    "score": -0.724,
    "result": {
-    "status": "PENDING"
-   }
+    "status": "OPEN",
+    "entry_date": "2026-12-15",
+    "fill": 383.9519,
+    "stop": 377.0475,
+    "target": 394.3085,
+    "exit_date": "2026-12-15",
+    "exit": 386.92,
+    "R": 0.4299,
+    "ret": 0.0077,
+    "days_held": 1
+   },
+   "last_price": 386.92
   },
   {
    "strategy": "A",
@@ -692,8 +707,18 @@
    "below_sma5_atr": 1.36,
    "score": -0.828,
    "result": {
-    "status": "PENDING"
-   }
+    "status": "OPEN",
+    "entry_date": "2026-12-15",
+    "fill": 451.0054,
+    "stop": 441.8534,
+    "target": 464.7334,
+    "exit_date": "2026-12-15",
+    "exit": 446.61,
+    "R": -0.4803,
+    "ret": -0.0097,
+    "days_held": 1
+   },
+   "last_price": 446.61
   },
   {
    "strategy": "A",
@@ -712,8 +737,18 @@
    "below_sma5_atr": 1.03,
    "score": -0.894,
    "result": {
-    "status": "PENDING"
-   }
+    "status": "OPEN",
+    "entry_date": "2026-12-15",
+    "fill": 428.4541,
+    "stop": 418.6466,
+    "target": 443.1654,
+    "exit_date": "2026-12-15",
+    "exit": 432.73,
+    "R": 0.436,
+    "ret": 0.01,
+    "days_held": 1
+   },
+   "last_price": 432.73
   },
   {
    "strategy": "A",
@@ -732,8 +767,18 @@
    "below_sma5_atr": 0.9,
    "score": -0.896,
    "result": {
-    "status": "PENDING"
-   }
+    "status": "STOP",
+    "entry_date": "2026-12-15",
+    "fill": 258.9194,
+    "stop": 253.0327,
+    "target": 267.7494,
+    "exit_date": "2026-12-15",
+    "exit": 253.0327,
+    "R": -1.0,
+    "ret": -0.0227,
+    "days_held": 1
+   },
+   "last_price": 251.85
   },
   {
    "strategy": "A",
@@ -752,9 +797,119 @@
    "below_sma5_atr": 1.01,
    "score": -0.996,
    "result": {
+    "status": "OPEN",
+    "entry_date": "2026-12-15",
+    "fill": 125.7528,
+    "stop": 124.3045,
+    "target": 127.9253,
+    "exit_date": "2026-12-15",
+    "exit": 125.39,
+    "R": -0.2505,
+    "ret": -0.0029,
+    "days_held": 1
+   },
+   "last_price": 125.39
+  },
+  {
+   "strategy": "A",
+   "signal_date": "2026-12-15",
+   "symbol": "ERIE",
+   "name": "Erie Indemnity",
+   "sector": "Financials",
+   "close": 251.85,
+   "entry": 247.81,
+   "stop": 241.75,
+   "target": 256.9,
+   "risk": 6.0624,
+   "risk_pct": 2.45,
+   "reward_pct": 3.67,
+   "rsi2": 0.2,
+   "below_sma5_atr": 1.63,
+   "score": -0.225,
+   "result": {
+    "status": "PENDING"
+   }
+  },
+  {
+   "strategy": "A",
+   "signal_date": "2026-12-15",
+   "symbol": "PSA",
+   "name": "Public Storage",
+   "sector": "Real Estate",
+   "close": 317.92,
+   "entry": 314.81,
+   "stop": 310.15,
+   "target": 321.81,
+   "risk": 4.6643,
+   "risk_pct": 1.48,
+   "reward_pct": 2.22,
+   "rsi2": 0.5,
+   "below_sma5_atr": 1.61,
+   "score": -0.458,
+   "result": {
+    "status": "PENDING"
+   }
+  },
+  {
+   "strategy": "A",
+   "signal_date": "2026-12-15",
+   "symbol": "TYL",
+   "name": "Tyler Technologies",
+   "sector": "Information Technology",
+   "close": 398.28,
+   "entry": 392.26,
+   "stop": 383.22,
+   "target": 405.81,
+   "risk": 9.0349,
+   "risk_pct": 2.3,
+   "reward_pct": 3.45,
+   "rsi2": 0.5,
+   "below_sma5_atr": 1.21,
+   "score": -0.529,
+   "result": {
+    "status": "PENDING"
+   }
+  },
+  {
+   "strategy": "A",
+   "signal_date": "2026-12-15",
+   "symbol": "CINF",
+   "name": "Cincinnati Financial",
+   "sector": "Financials",
+   "close": 173.56,
+   "entry": 171.74,
+   "stop": 169.02,
+   "target": 175.83,
+   "risk": 2.7251,
+   "risk_pct": 1.59,
+   "reward_pct": 2.38,
+   "rsi2": 0.6,
+   "below_sma5_atr": 1.36,
+   "score": -0.563,
+   "result": {
+    "status": "PENDING"
+   }
+  },
+  {
+   "strategy": "A",
+   "signal_date": "2026-12-15",
+   "symbol": "XLP",
+   "name": "Consumer Staples Select Sector SPDR",
+   "sector": "ETF",
+   "close": 87.9,
+   "entry": 87.19,
+   "stop": 86.12,
+   "target": 88.79,
+   "risk": 1.0698,
+   "risk_pct": 1.23,
+   "reward_pct": 1.84,
+   "rsi2": 0.6,
+   "below_sma5_atr": 1.13,
+   "score": -0.586,
+   "result": {
     "status": "PENDING"
    }
   }
  ],
- "updated": "2026-12-16T09:36:57+00:00"
+ "updated": "2026-12-17T01:54:21+00:00"
 }
