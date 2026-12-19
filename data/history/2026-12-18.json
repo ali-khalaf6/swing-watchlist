@@ -1,0 +1,24 @@
+{
+ "generated_at": "2026-12-19T00:52:10+00:00",
+ "signal_date": "2026-12-18",
+ "market": {
+  "spy_close": 727.39,
+  "spy_sma200": 735.88,
+  "spy_rsi2": 91.7,
+  "spy_up200": false
+ },
+ "strategies": {
+  "C": {
+   "name": "Market-dip stretch",
+   "rr": 2.0,
+   "market_ok": false,
+   "picks": []
+  },
+  "A": {
+   "name": "Market-dip RSI(2)",
+   "rr": 1.5,
+   "market_ok": false,
+   "picks": []
+  }
+ }
+}
