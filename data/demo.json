@@ -21,7 +21,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-11-23"
    },
-   "last_price": 228.61
+   "last_price": 227.71
   },
   {
    "strategy": "A",
@@ -43,7 +43,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-11-23"
    },
-   "last_price": 52.16
+   "last_price": 51.45
   },
   {
    "strategy": "A",
@@ -65,7 +65,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-11-23"
    },
-   "last_price": 475.54
+   "last_price": 470.13
   },
   {
    "strategy": "A",
@@ -87,7 +87,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-11-23"
    },
-   "last_price": 25.79
+   "last_price": 26.11
   },
   {
    "strategy": "A",
@@ -109,7 +109,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-11-23"
    },
-   "last_price": 1106.31
+   "last_price": 1117.8
   },
   {
    "strategy": "A",
@@ -131,7 +131,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-12-07"
    },
-   "last_price": 452.15
+   "last_price": 458.76
   },
   {
    "strategy": "A",
@@ -153,7 +153,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-12-07"
    },
-   "last_price": 337.76
+   "last_price": 342.01
   },
   {
    "strategy": "A",
@@ -175,7 +175,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-12-07"
    },
-   "last_price": 320.01
+   "last_price": 319.74
   },
   {
    "strategy": "A",
@@ -197,7 +197,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-12-08"
    },
-   "last_price": 470.05
+   "last_price": 472.32
   },
   {
    "strategy": "A",
@@ -219,7 +219,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-12-08"
    },
-   "last_price": 107.65
+   "last_price": 108.96
   },
   {
    "strategy": "A",
@@ -249,7 +249,7 @@
     "ret": -0.0201,
     "days_held": 3
    },
-   "last_price": 1106.31
+   "last_price": 1117.8
   },
   {
    "strategy": "A",
@@ -271,7 +271,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-12-08"
    },
-   "last_price": 117.67
+   "last_price": 117.54
   },
   {
    "strategy": "A",
@@ -293,7 +293,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-12-08"
    },
-   "last_price": 391.35
+   "last_price": 380.39
   },
   {
    "strategy": "A",
@@ -323,7 +323,7 @@
     "ret": -0.02,
     "days_held": 4
    },
-   "last_price": 104.88
+   "last_price": 103.44
   },
   {
    "strategy": "A",
@@ -353,7 +353,7 @@
     "ret": -0.017,
     "days_held": 1
    },
-   "last_price": 389.61
+   "last_price": 391.17
   },
   {
    "strategy": "A",
@@ -375,7 +375,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-12-11"
    },
-   "last_price": 87.83
+   "last_price": 87.85
   },
   {
    "strategy": "A",
@@ -397,7 +397,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-12-11"
    },
-   "last_price": 281.92
+   "last_price": 282.65
   },
   {
    "strategy": "A",
@@ -427,7 +427,7 @@
     "ret": -0.0129,
     "days_held": 1
    },
-   "last_price": 81.52
+   "last_price": 82.46
   },
   {
    "strategy": "A",
@@ -449,7 +449,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-12-14"
    },
-   "last_price": 389.61
+   "last_price": 391.17
   },
   {
    "strategy": "A",
@@ -479,7 +479,7 @@
     "ret": 0.0606,
     "days_held": 5
    },
-   "last_price": 29.85
+   "last_price": 31.09
   },
   {
    "strategy": "A",
@@ -501,7 +501,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-12-14"
    },
-   "last_price": 114.63
+   "last_price": 114.95
   },
   {
    "strategy": "A",
@@ -531,7 +531,7 @@
     "ret": -0.0173,
     "days_held": 4
    },
-   "last_price": 72.42
+   "last_price": 72.69
   },
   {
    "strategy": "A",
@@ -553,7 +553,7 @@
     "status": "NOT_FILLED",
     "entry_date": "2026-12-14"
    },
-   "last_price": 471.49
+   "last_price": 458.63
   },
   {
    "strategy": "A",
@@ -583,7 +583,7 @@
     "ret": 0.0309,
     "days_held": 2
    },
-   "last_price": 109.81
+   "last_price": 107.46
   },
   {
    "strategy": "A",
@@ -607,13 +607,13 @@
     "fill": 152.9364,
     "stop": 149.6936,
     "target": 157.8006,
-    "exit_date": "2026-12-18",
-    "exit": 156.56,
-    "R": 1.1174,
-    "ret": 0.0237,
-    "days_held": 3
+    "exit_date": "2026-12-21",
+    "exit": 155.66,
+    "R": 0.8399,
+    "ret": 0.0178,
+    "days_held": 4
    },
-   "last_price": 156.56
+   "last_price": 155.66
   },
   {
    "strategy": "A",
@@ -643,7 +643,7 @@
     "ret": 0.045,
     "days_held": 2
    },
-   "last_price": 95.92
+   "last_price": 91.88
   },
   {
    "strategy": "A",
@@ -673,7 +673,7 @@
     "ret": 0.021,
     "days_held": 1
    },
-   "last_price": 155.89
+   "last_price": 155.2
   },
   {
    "strategy": "A",
@@ -703,7 +703,7 @@
     "ret": 0.0208,
     "days_held": 3
    },
-   "last_price": 1041.02
+   "last_price": 1030.56
   },
   {
    "strategy": "A",
@@ -733,7 +733,7 @@
     "ret": 0.027,
     "days_held": 4
    },
-   "last_price": 389.61
+   "last_price": 391.17
   },
   {
    "strategy": "A",
@@ -763,7 +763,7 @@
     "ret": -0.0203,
     "days_held": 2
    },
-   "last_price": 455.39
+   "last_price": 450.68
   },
   {
    "strategy": "A",
@@ -793,7 +793,7 @@
     "ret": 0.0343,
     "days_held": 2
    },
-   "last_price": 471.49
+   "last_price": 458.63
   },
   {
    "strategy": "A",
@@ -823,7 +823,7 @@
     "ret": -0.0227,
     "days_held": 1
    },
-   "last_price": 255.04
+   "last_price": 256.55
   },
   {
    "strategy": "A",
@@ -853,7 +853,7 @@
     "ret": -0.0139,
     "days_held": 2
    },
-   "last_price": 125.48
+   "last_price": 125.64
   },
   {
    "strategy": "A",
@@ -883,7 +883,7 @@
     "ret": 0.0369,
     "days_held": 3
    },
-   "last_price": 255.04
+   "last_price": 256.55
   },
   {
    "strategy": "A",
@@ -913,7 +913,7 @@
     "ret": 0.0222,
     "days_held": 1
    },
-   "last_price": 324.05
+   "last_price": 320.59
   },
   {
    "strategy": "A",
@@ -943,7 +943,7 @@
     "ret": 0.0345,
     "days_held": 3
    },
-   "last_price": 407.79
+   "last_price": 404.27
   },
   {
    "strategy": "A",
@@ -973,7 +973,7 @@
     "ret": 0.0238,
     "days_held": 3
    },
-   "last_price": 176.57
+   "last_price": 177.13
   },
   {
    "strategy": "A",
@@ -1003,8 +1003,8 @@
     "ret": 0.0184,
     "days_held": 3
    },
-   "last_price": 89.14
+   "last_price": 87.26
   }
  ],
- "updated": "2026-12-19T00:52:10+00:00"
+ "updated": "2026-12-22T02:51:04+00:00"
 }
