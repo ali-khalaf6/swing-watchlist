@@ -1,0 +1,70 @@
+{
+ "generated_at": "2027-01-01T02:04:05+00:00",
+ "signal_date": "2026-12-30",
+ "market": {
+  "spy_close": 729.61,
+  "spy_sma200": 738.07,
+  "spy_rsi2": 13.6,
+  "spy_up200": false
+ },
+ "strategies": {
+  "C": {
+   "name": "Market-dip stretch",
+   "rr": 2.0,
+   "market_ok": false,
+   "picks": []
+  },
+  "A": {
+   "name": "Market-dip RSI(2)",
+   "rr": 1.5,
+   "market_ok": true,
+   "picks": [
+    {
+     "symbol": "CVNA",
+     "name": "Carvana",
+     "sector": "Consumer Discretionary",
+     "close": 78.02,
+     "entry": 76.67,
+     "stop": 74.63,
+     "target": 79.71,
+     "risk": 2.0314,
+     "risk_pct": 2.65,
+     "reward_pct": 3.97,
+     "rsi2": 3.4,
+     "below_sma5_atr": 0.72,
+     "score": -3.359
+    },
+    {
+     "symbol": "EW",
+     "name": "Edwards Lifesciences",
+     "sector": "Health Care",
+     "close": 104.26,
+     "entry": 103.28,
+     "stop": 101.82,
+     "target": 105.48,
+     "risk": 1.4659,
+     "risk_pct": 1.42,
+     "reward_pct": 2.13,
+     "rsi2": 3.6,
+     "below_sma5_atr": 0.57,
+     "score": -3.624
+    },
+    {
+     "symbol": "VTRS",
+     "name": "Viatris",
+     "sector": "Health Care",
+     "close": 19.12,
+     "entry": 18.86,
+     "stop": 18.48,
+     "target": 19.44,
+     "risk": 0.3853,
+     "risk_pct": 2.04,
+     "reward_pct": 3.06,
+     "rsi2": 4.6,
+     "below_sma5_atr": 0.5,
+     "score": -4.588
+    }
+   ]
+  }
+ }
+}
