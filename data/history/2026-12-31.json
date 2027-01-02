@@ -1,0 +1,100 @@
+{
+ "generated_at": "2027-01-02T02:10:52+00:00",
+ "signal_date": "2026-12-31",
+ "market": {
+  "spy_close": 723.41,
+  "spy_sma200": 738.34,
+  "spy_rsi2": 6.0,
+  "spy_up200": false
+ },
+ "strategies": {
+  "C": {
+   "name": "Market-dip stretch",
+   "rr": 2.0,
+   "market_ok": false,
+   "picks": []
+  },
+  "A": {
+   "name": "Market-dip RSI(2)",
+   "rr": 1.5,
+   "market_ok": true,
+   "picks": [
+    {
+     "symbol": "TDY",
+     "name": "Teledyne Technologies",
+     "sector": "Information Technology",
+     "close": 653.41,
+     "entry": 645.99,
+     "stop": 634.87,
+     "target": 662.68,
+     "risk": 11.1259,
+     "risk_pct": 1.72,
+     "reward_pct": 2.58,
+     "rsi2": 1.4,
+     "below_sma5_atr": 0.68,
+     "score": -1.39
+    },
+    {
+     "symbol": "MAS",
+     "name": "Masco",
+     "sector": "Industrials",
+     "close": 74.57,
+     "entry": 73.58,
+     "stop": 72.08,
+     "target": 75.81,
+     "risk": 1.4921,
+     "risk_pct": 2.03,
+     "reward_pct": 3.04,
+     "rsi2": 1.5,
+     "below_sma5_atr": 0.99,
+     "score": -1.486
+    },
+    {
+     "symbol": "ABNB",
+     "name": "Airbnb",
+     "sector": "Consumer Discretionary",
+     "close": 178.1,
+     "entry": 175.73,
+     "stop": 172.18,
+     "target": 181.06,
+     "risk": 3.5539,
+     "risk_pct": 2.02,
+     "reward_pct": 3.03,
+     "rsi2": 1.9,
+     "below_sma5_atr": 0.78,
+     "score": -1.885
+    },
+    {
+     "symbol": "IR",
+     "name": "Ingersoll Rand",
+     "sector": "Industrials",
+     "close": 82.15,
+     "entry": 81.07,
+     "stop": 79.46,
+     "target": 83.5,
+     "risk": 1.6162,
+     "risk_pct": 1.99,
+     "reward_pct": 2.99,
+     "rsi2": 2.7,
+     "below_sma5_atr": 1.01,
+     "score": -2.677
+    },
+    {
+     "symbol": "LYV",
+     "name": "Live Nation Entertainment",
+     "sector": "Communication Services",
+     "close": 186.73,
+     "entry": 184.58,
+     "stop": 181.37,
+     "target": 189.41,
+     "risk": 3.2176,
+     "risk_pct": 1.74,
+     "reward_pct": 2.61,
+     "rsi2": 2.8,
+     "below_sma5_atr": 1.56,
+     "score": -2.76
+    }
+   ]
+  }
+ }
+}

@@ -1,7 +1,7 @@
 {
- "generated_at": "2027-01-01T02:04:05+00:00",
+ "generated_at": "2027-01-02T02:10:52+00:00",
  "from": "2017-01-01",
- "to": "2026-12-30",
+ "to": "2026-12-31",
  "split": "2023-01-01",
  "universe_size": 514,
  "strategies": {
@@ -924,6 +924,34 @@
    },
    "recent": [
     {
+     "status": "OPEN",
+     "entry_date": "2026-12-31",
+     "fill": 103.3344,
+     "stop": 101.8685,
+     "target": 105.5332,
+     "exit_date": "2026-12-31",
+     "exit": 103.63,
+     "R": 0.2017,
+     "ret": 0.0029,
+     "days_held": 1,
+     "symbol": "EW",
+     "signal_date": "2026-12-30"
+    },
+    {
+     "status": "OPEN",
+     "entry_date": "2026-12-31",
+     "fill": 76.7041,
+     "stop": 74.6727,
+     "target": 79.7511,
+     "exit_date": "2026-12-31",
+     "exit": 77.39,
+     "R": 0.3377,
+     "ret": 0.0089,
+     "days_held": 1,
+     "symbol": "CVNA",
+     "signal_date": "2026-12-30"
+    },
+    {
      "status": "TARGET",
      "entry_date": "2026-12-16",
      "fill": 314.8473,
@@ -1453,34 +1481,6 @@
      "ret": -0.07,
      "days_held": 3,
      "symbol": "MRNA",
-     "signal_date": "2026-11-16"
-    },
-    {
-     "status": "TARGET",
-     "entry_date": "2026-11-17",
-     "fill": 158.1566,
-     "stop": 154.2979,
-     "target": 163.9446,
-     "exit_date": "2026-11-19",
-     "exit": 163.9446,
-     "R": 1.5,
-     "ret": 0.0366,
-     "days_held": 3,
-     "symbol": "EMR",
-     "signal_date": "2026-11-16"
-    },
-    {
-     "status": "STOP",
-     "entry_date": "2026-11-17",
-     "fill": 295.1279,
-     "stop": 288.6784,
-     "target": 304.802,
-     "exit_date": "2026-11-17",
-     "exit": 288.6784,
-     "R": -1.0,
-     "ret": -0.0219,
-     "days_held": 1,
-     "symbol": "VEEV",
      "signal_date": "2026-11-16"
     }
    ]
